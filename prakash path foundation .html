@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prakash Path Foundation</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #00111f, #000a13);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(6px);
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #00b4d8;
+      text-shadow: 0 0 10px #00b4d8;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00b4d8;
+      text-shadow: 0 0 10px #00b4d8;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 120px 10% 80px;
+      background: linear-gradient(180deg, rgba(0,0,0,0.4), rgba(0,0,0,0.8)), 
+        url('https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      position: relative;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      color: #00b4d8;
+      text-shadow: 0 0 15px #00b4d8;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00b4d8; }
+      to { text-shadow: 0 0 25px #00b4d8; }
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-top: 15px;
+      color: #f0f0f0;
+    }
+
+    section {
+      padding: 70px 10%;
+    }
+
+    h3 {
+      font-size: 30px;
+      color: #00b4d8;
+      text-align: center;
+      margin-bottom: 25px;
+      text-shadow: 0 0 10px #00b4d8;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 25px rgba(0,180,216,0.1);
+      margin-bottom: 30px;
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    p { line-height: 1.7; }
+
+    .branches {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .branch {
+      flex: 1 1 250px;
+      background: rgba(255,255,255,0.07);
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .contact {
+      background: linear-gradient(180deg, #00111f, #000a13);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 60px 10%;
+      text-align: center;
+    }
+
+    .contact a, .contact button {
+      background: #00b4d8;
+      color: #000;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+      display: inline-block;
+      margin: 10px;
+    }
+
+    .contact a:hover, button:hover {
+      background: #00e1ff;
+      box-shadow: 0 0 15px #00e1ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #ccc;
+      background: rgba(0,0,0,0.6);
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    @media(max-width:768px){
+      .hero h2{font-size:28px;}
+      .branches{flex-direction:column;align-items:center;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Prakash Path Foundation</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#mission">Mission</a>
+    <a href="#branches">Branches</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>ज्ञान की रौशनी, विकास का पथ ✨</h2>
+  <p>Empowering Uttarakhand & India with Education, Awareness & Hope</p>
+</section>
+
+<section id="about">
+  <h3>हमारे बारे में (About Us)</h3>
+  <div class="card">
+    <p>
+      <strong>Prakash Path Foundation</strong> एक सामाजिक संगठन है जो उत्तराखंड और पूरे भारत में शिक्षा, 
+      सामाजिक जागरूकता और मानव सेवा के क्षेत्र में कार्यरत है।  
+      हमारा मानना है कि *“जब ज्ञान का प्रकाश हर घर तक पहुंचेगा, तभी सच्चा विकास संभव है।”*
+    </p>
+  </div>
+</section>
+
+<section id="mission">
+  <h3>हमारा उद्देश्य (Our Mission)</h3>
+  <div class="card">
+    <p>
+      🌱 शिक्षा, स्वच्छता, महिला सशक्तिकरण और पर्यावरण संरक्षण के लिए जनजागरण।  
+      📚 गरीब और वंचित बच्चों के लिए शिक्षा सामग्री और मार्गदर्शन।  
+      ❤️ समाज में एकता, समानता और सहानुभूति को बढ़ावा देना।  
+      🌏 भारत के हर कोने में उजाला फैलाना — *“Har Mann Mein Prakash, Har Path Mein Vikas!”*
+    </p>
+  </div>
+</section>
+
+<section id="branches">
+  <h3>हमारी शाखाएँ (Our Branches)</h3>
+  <div class="branches">
+    <div class="branch">
+      <h4>📍 उत्तराखंड शाखा</h4>
+      <p>Haridwar - Bhagwanpur</p>
+    </div>
+    <div class="branch">
+      <h4>📍 बिहार शाखा</h4>
+      <p>Bihar - Regional Office</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h3>हमसे जुड़ें (Get in Touch)</h3>
+  <p>📞 संपर्क करें: <strong><a href="tel:9760376293" style="color:#00e1ff;">9760376293</a></strong></p>
+  <a href="https://www.instagram.com/prakash_path_foundation?igsh=MTZrOXhqbmFqMGZkMg==" target="_blank">📸 Follow on Instagram</a>
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})">⬆️ Back to Top</button>
+</section>
+
+<footer>
+  © 2025 Prakash Path Foundation | Designed with 💙 for Uttarakhand & India
+</footer>
+
+</body>
+</html>
